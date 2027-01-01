@@ -1494,9 +1494,9 @@ dependencies = [
 
 [[package]]
 name = "rustemon"
-version = "4.8.0"
+version = "4.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "278f754eea91681232e5cd0d69e32ad6a5b736c21df1a69059d175ef4c691c5d"
+checksum = "ff33455e9a2e2990aa8e7e0918fd696a6567641576cce574cac58815b38487d4"
 dependencies = [
  "http-cache-reqwest",
  "reqwest",
